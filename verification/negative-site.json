@@ -1,0 +1,53 @@
+{
+  "project": "disney",
+  "variant": "faithful",
+  "clean_issues_before": 0,
+  "negative_controls": [
+    {
+      "control": "broken_internal_link",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "missing_link_target"
+      ],
+      "sample": [
+        {
+          "type": "missing_link_target",
+          "page": "policies.html",
+          "href": "__definitely_missing_page__.html"
+        }
+      ]
+    },
+    {
+      "control": "broken_anchor",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "missing_anchor"
+      ],
+      "sample": [
+        {
+          "type": "missing_anchor",
+          "page": "policies.html",
+          "href": "index.html#__missing_anchor__"
+        }
+      ]
+    },
+    {
+      "control": "missing_page",
+      "detected": true,
+      "issues_count": 1,
+      "issue_types": [
+        "missing_anchor"
+      ],
+      "sample": [
+        {
+          "type": "missing_anchor",
+          "page": "policies.html",
+          "href": "index.html#__missing_anchor__"
+        }
+      ]
+    }
+  ],
+  "clean_after": true
+}
