@@ -1,0 +1,16 @@
+$[mp := "generated/meta/" + page.name + ".json"]$[d := inject(mp)]<!doctype html>
+<html lang="en" suppressHydrationWarning>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$[html_escape(d.title)]</title>
+<meta name="description" content="$[attr_escape(d.description)]">
+<meta name="keywords" content="Disney, Open Source, OSS, GitHub, Contributions">
+<meta name="generator" content="Nift">
+<link rel="canonical" href="$[attr_escape(d.canonical)]">
+<meta property="og:title" content="$[html_escape(d.title)]">
+<meta property="og:description" content="$[attr_escape(d.description)]">
+<link rel="stylesheet" href="@path('public/assets/app.css')">
+</head>
+<body><div id="root">@content</div><script src="@path('public/assets/app.js')" defer></script></body>
+</html>
