@@ -1,0 +1,20 @@
+{
+  "name": "disney-open-source-faithful",
+  "private": true,
+  "description": "Faithful Nift migration of the Disney Open Source Program Office site (experiment)",
+  "scripts": {
+    "data": "node scripts/prepare.mjs",
+    "ssr": "node scripts/ssr.mjs",
+    "client": "node scripts/client.mjs",
+    "css": "tailwindcss -i src/globals.css -o public/assets/app.css --minify",
+    "build": "npm run data && npm run css && npm run ssr && npm run client && nift build --all"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "tailwindcss": "3.4.18"
+  }
+}
