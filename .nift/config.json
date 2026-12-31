@@ -8,5 +8,36 @@
     "build-threads": 4,
     "incremental-mode": "modified",
     "minify-exts": []
+  },
+  "tasks": {
+    "publish": {
+      "command": "node scripts/publish.mjs --nift /root/nift425/nift",
+      "inputs": [
+        "scripts/*.py",
+        "scripts/*.mjs",
+        "templates/**",
+        "content/**",
+        "data/**",
+        "src/**",
+        "assets-src/**",
+        "package.json",
+        "package-lock.json",
+        "tailwind.config.js",
+        "verification/task-cache-schema.json"
+      ],
+      "outputs": [
+        "public/**",
+        "generated/**"
+      ],
+      "cache": true,
+      "toolchain": [
+        "node --version"
+      ],
+      "resources": {
+        "cpu": 2,
+        "memoryMb": 1024
+      },
+      "description": "Faithful Disney OSPO manifest-gated publication."
+    }
   }
 }
