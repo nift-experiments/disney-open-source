@@ -1,22 +1,11 @@
 {
   "publish_seconds": 0.983,
   "html_total": 3,
+  "site_issues": 0,
   "certification": {
     "publish_seconds": 0.983,
     "rc": 0,
     "html_total": 3,
-    "publish_json": {
-      "ok": true,
-      "rebuilt": 3,
-      "timings": {
-        "data": 0.002509024000000004,
-        "css": 0.807213835,
-        "ssr": 0.07241826099999991,
-        "client": 0.029232004999999957,
-        "nift": 0.007163650999999959
-      },
-      "seconds": 0.9190133070000001
-    },
     "site_issues": 0
   },
   "task_cache": {
